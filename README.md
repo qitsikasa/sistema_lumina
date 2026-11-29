@@ -322,8 +322,7 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE.md](LICENSE.m
 
 ---
 
-**⭐ Si te gusta este proyecto, ¡dale una estrella en GitHub! ⭐**
-
-**🚀 ¡Hecho con Flutter y mucho café! ☕**
 
 </div>
+
+"Nota: La base de datos en la nube (Supabase) fue desactivada tras haber pasado años del desarrollo, por lo que no cargará datos reales."
